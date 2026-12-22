@@ -70,7 +70,6 @@ scoop bucket add mvrpl https://github.com/mvrpl/windows-apps
 - [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Fqcloud.json&query=%24.version&style=flat&label=qcloud&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/qcloud.json) `scoop install qcloud`
 - [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Fredli.json&query=%24.version&style=flat&label=redli&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/redli.json) `scoop install redli`
 - [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Finfracost.json&query=%24.version&style=flat&label=infracost&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/infracost.json) `scoop install infracost`
-- [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Frscode.json&query=%24.version&style=flat&label=rscode&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/rscode.json) `scoop install rscode`
 
 ## GUI Applications
 
@@ -78,6 +77,7 @@ scoop bucket add mvrpl https://github.com/mvrpl/windows-apps
 - [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Fdesktop-chsht.json&query=%24.version&style=flat&label=desktop-chsht&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/desktop-chsht.json) `scoop install desktop-chsht`
 - [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Flockbook.json&query=%24.version&style=flat&label=lockbook&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/lockbook.json) `scoop install lockbook`
 - [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Fparquet-viewer.json&query=%24.version&style=flat&label=parquet-viewer&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/parquet-viewer.json) `scoop install parquet-viewer`
+- [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Frscode.json&query=%24.version&style=flat&label=rscode&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/rscode.json) `scoop install rscode`
 
 ## Contributing
 
