@@ -1,12 +1,12 @@
 {
-    "version": "26.12.10",
+    "version": "26.12.19",
     "description": "The private note-taking platform.",
     "homepage": "https://lockbook.net",
     "license": "Unlicense",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lockbook/lockbook/releases/download/26.12.10/lockbook-windows-cli.zip",
-            "hash": "0a30de1fff9c28c7345da1f2a4914fe1dec886375c6842c99d294cfa80fdda58"
+            "url": "https://github.com/lockbook/lockbook/releases/download/26.12.19/lockbook-windows-cli.zip",
+            "hash": "faff8c44d2e78dd5a4af00273bd96452b34d336004de159c723500a98906a847"
         }
     },
     "bin": "lockbook.exe",

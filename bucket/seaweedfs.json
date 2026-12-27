@@ -1,12 +1,12 @@
 {
-    "version": "4.57",
+    "version": "4.59",
     "description": "SeaweedFS is a fast distributed storage system for blobs, objects, files, and data lake, for billions of files.",
     "homepage": "https://github.com/seaweedfs/seaweedfs",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.57/windows_amd64.zip",
-            "hash": "460b9256bfbb5cdb9c90010c3e171be57d3695088fa2dda8051770c091372525"
+            "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/windows_amd64.zip",
+            "hash": "319d9bcf31f5b3bf011519c141a7670cb03db219240353c5a5703f72f8a94481"
         }
     },
     "bin": [
