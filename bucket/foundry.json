@@ -1,0 +1,29 @@
+{
+    "version": "1.11.0",
+    "description": "Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.",
+    "homepage": "https://getfoundry.sh",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/foundry-rs/foundry/releases/download/v1.11.0/foundry_v1.11.0_win32_amd64.zip",
+            "hash": "2683db904d12f9aa47bea4739fcd212a7b172f55bdbb46105d1ea6a8b2d40ee2"
+        }
+    },
+    "bin": [
+        "anvil.exe",
+        "cast.exe",
+        "chisel.exe",
+        "forge.exe",
+        "solar.exe"
+    ],
+    "checkver": {
+        "github": "https://github.com/foundry-rs/foundry"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/foundry-rs/foundry/releases/download/v$version/foundry_v$version_win32_amd64.zip"
+            }
+        }
+    }
+}
