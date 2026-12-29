@@ -1,12 +1,12 @@
 {
-    "version": "0.3.13",
+    "version": "0.3.18",
     "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
     "homepage": "https://sujalx77.github.io/Rustyrar",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.13/RustyRAR-v0.3.13-windows-x64-setup.exe",
-            "hash": "b500fa8e9e88d86c724a5a617f95bced307a7cc2bc2bca522223e529c6b98408"
+            "url": "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.18/RustyRAR-v0.3.18-windows-x64-setup.exe",
+            "hash": "8a83cceacc3bb282782296faa3cf06709672ad4b640c02fd9db5ce28115763a7"
         }
     },
     "depends": "extras/winrar",
