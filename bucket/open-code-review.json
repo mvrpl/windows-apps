@@ -1,12 +1,12 @@
 {
-    "version": "1.15.5",
+    "version": "1.15.7",
     "description": "Open Code Review brings Alibaba's battle-tested code review Agent into your workflow.",
     "homepage": "https://open-codereview.ai",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.5/opencodereview-windows-amd64.exe",
-            "hash": "be155caffec7a01376a34ffdb4a61f973df089410175312e402a9d4ecd2d47be",
+            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.7/opencodereview-windows-amd64.exe",
+            "hash": "2f0deadd244f4a488f94bda149310b38a52439bfcfb8fa7547a67538ee0155c4",
             "bin": [
                 [
                     "opencodereview-windows-amd64.exe",
@@ -15,8 +15,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.5/opencodereview-windows-arm64.exe",
-            "hash": "d7daee03f5b07f5f04ad19ef29dfe71e03d2f31ce9de90fa8e85dd70a272dbf4",
+            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.15.7/opencodereview-windows-arm64.exe",
+            "hash": "02b49efea43e2efa5c46d53a1382a6ece01ba5ced6ab4bd77e12ac3a5bceee9b",
             "bin": [
                 [
                     "opencodereview-windows-arm64.exe",
