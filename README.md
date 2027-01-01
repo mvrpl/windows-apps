@@ -80,6 +80,7 @@ scoop bucket add mvrpl https://github.com/mvrpl/windows-apps
 - [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Fparquet-viewer.json&query=%24.version&style=flat&label=parquet-viewer&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/parquet-viewer.json) `scoop install parquet-viewer`
 - [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Frustyrar.json&query=%24.version&style=flat&label=rustyrar&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/rustyrar.json) `scoop install rustyrar`
 - [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Frscode.json&query=%24.version&style=flat&label=rscode&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/rscode.json) `scoop install rscode`
+- [![Scoop Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmvrpl%2Fwindows-apps%2Frefs%2Fheads%2Fmain%2Fbucket%2Fusbridge.json&query=%24.version&style=flat&label=usbridge&color=%23012456)](https://github.com/mvrpl/windows-apps/blob/main/bucket/usbridge.json) `scoop install usbridge`
 
 ## Contributing
 
